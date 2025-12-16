@@ -1,0 +1,9 @@
+.Galaxy_love  {
+Content: "Feliz cumple"
+position: absolute;
+bottom: 5vh;
+width: 230vm;
+max-width: 200px;
+height: auto;
+"💖" "💫"
+}
